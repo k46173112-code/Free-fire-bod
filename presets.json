@@ -1,0 +1,5 @@
+{
+  "redmi note 13": { "general": 195, "redDot": 185, "x2": 175, "x4": 165, "dpi": 440 },
+  "iphone 15": { "general": 175, "redDot": 170, "x2": 160, "x4": 150, "dpi": "N/A (iOS)" },
+  "poco x6": { "general": 200, "redDot": 190, "x2": 180, "x4": 170, "dpi": 480 }
+}
